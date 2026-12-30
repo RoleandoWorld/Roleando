@@ -1,10 +1,12 @@
-# Roleando
+<p align="center"><img src="imagenes/portada.jpg" alt="Roleando" width="100%"></p>
 
 Un mundo de Ragnarok para jugar solo, en tu PC. Lo habitan cientos de residentes que pasean, cazan, venden, arman parties y te acompañan. Es gratis y no necesita internet para jugar.
 
-## Descargar y jugar
+<p align="center"><a href="https://github.com/RoleandoWorld/Roleando/releases/latest/download/Roleando.zip"><img src="imagenes/descargar.png" alt="Descargar Roleando, gratis para Windows 10 y 11" width="420"></a></p>
 
-1. Entra en [Releases](https://github.com/RoleandoWorld/Roleando/releases) y baja **Roleando.zip**. Es el único archivo que necesitas.
+## Cómo se instala
+
+1. Pulsa el botón [**Descargar Roleando**](https://github.com/RoleandoWorld/Roleando/releases/latest/download/Roleando.zip) y espera a que baje `Roleando.zip`. El botón verde «Code» de GitHub no sirve para jugar.
 2. Descomprímelo completo, por ejemplo en `C:\Roleando`.
 3. Entra en la carpeta `juego` y abre **INICIAR.cmd**. La primera vez baja solo el archivo de gráficos (2,5 GB); si se corta, sigue donde quedó.
 4. Se abren dos pestañas en tu navegador. En el panel, entra a **Cuentas** y crea la tuya. Con ella entras al juego.
