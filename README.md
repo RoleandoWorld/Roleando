@@ -67,7 +67,7 @@ Todo está en una sola ventana, en español y con atajos de teclado. Pulsa una i
 3. Entra en la carpeta `juego` y abre **INICIAR.cmd**. La primera vez baja solo el archivo de gráficos (2,5 GB); si se corta, sigue donde quedó.
 4. Se abren dos pestañas en tu navegador. En el panel, entra a **Cuentas** y crea la tuya. Con ella entras al juego.
 
-Para cerrar, abre **DETENER.cmd**.
+Para cerrar, pulsa **Apagar el juego** en el inicio del panel: guarda todo y apaga el mundo. También puedes abrir **DETENER.cmd**.
 
 ## Qué necesitas
 
