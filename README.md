@@ -4,6 +4,8 @@
 
 Un mundo de Ragnarok para jugar solo, en tu PC. Lo habitan cientos de residentes que pasean, cazan, venden, arman parties y te acompañan. Es gratis y no necesita internet para jugar.
 
+**[Únete al Discord de Roleando](https://discord.gg/XzArfRyb5s)** para pedir ayuda, dejar ideas y contar lo que te pasó con los residentes.
+
 ## De novato a leyenda del Gremio
 
 Como en un isekai: te inscribes en el Gremio de Aventureros, cumples misiones y subes de rango E a rango S. Cada rango te deja elegir una skill hecha para Roleando y te da una pasiva para siempre. Desde el rango B, el camino pasa por renacer.
@@ -90,4 +92,13 @@ Es opcional y viene apagada. Sin ella el juego está completo. Si la activas en 
 
 Proyecto de fans, gratis y sin fines de lucro. No tiene relación con Gravity. Ragnarok Online, sus gráficos y su música pertenecen a Gravity Co., Ltd.
 
-Funciona gracias a [rAthena](https://github.com/rathena/rathena) (licencia GPL v3) y [roBrowser](https://github.com/MrAntares/roBrowserLegacy).
+### Créditos
+
+Roleando está construido sobre el trabajo de otros proyectos de código abierto, modificados para este juego:
+
+- [rAthena](https://github.com/rathena/rathena), el servidor (GPL v3).
+- [Population Engine](https://github.com/YlenXWalker/Population-Engine), de Louis T Steinhil (YlenXWalker), la base del motor de residentes (GPL v3).
+- [ragnarokoffline.app](https://github.com/Flux159/ragnarokoffline.app), de Flux159, la variante de Population Engine de la que partió Roleando.
+- [roBrowserLegacy](https://github.com/MrAntares/roBrowserLegacy), el cliente para el navegador, a partir de la [versión de Flux159](https://github.com/Flux159/roBrowserLegacy) (GPL v3).
+
+También usa MariaDB, PHP y Node.js. Gracias a todas las personas que los hicieron.
